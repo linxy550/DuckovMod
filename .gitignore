@@ -1,0 +1,60 @@
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.VC.db
+*.vssscc
+*.vspscc
+
+# Build results
+[Bb]in/
+[Oo]bj/
+*.dll
+*.exe
+*.pdb
+*.mdb
+*.cache
+*.log
+*.zip
+*.tar.gz
+
+# NuGet
+*.nupkg
+*.snupkg
+project.assets.json
+project.nuget.cache
+*.csproj.nuget.dgspec.json
+*.csproj.nuget.g.props
+*.csproj.nuget.g.targets
+packages/
+
+# Rider
+.idea/
+*.sln.iml
+
+# VS Code
+.vscode/
+
+# Unity
+Library/
+Temp/
+Obj/
+Build/
+Builds/
+MemoryCaptures/
+UserSettings/
+
+# MonoDevelop
+*.pidb
+*.userprefs
+
+# Misc
+*.db
+*.sqlite
+*.bak
+*.orig
+Thumbs.db
+ehthumbs.db
+Desktop.ini
